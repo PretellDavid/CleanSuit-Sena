@@ -1,5 +1,5 @@
 Repositorio del proyecto CleanSuite - Módulos de Login, Bandeja de tareas y Asignar tareas
-URL: https://github.com/TUUSUARIO/TUREPOSITORIO   (reemplazar por el enlace real)
-Aprendiz: NOMBRE APELLIDO                         (reemplazar)
-Ficha: NUMERO_FICHA                               (reemplazar)
+URL: https://github.com/PretellDavid/CleanSuit-Sena
+Aprendiz: DAVID PRETELL
+Ficha:2977444
 Evidencia: GA7-220501096-AA2-EV02

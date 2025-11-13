@@ -1,5 +1,5 @@
 Proyecto de ejemplo CleanSuite para evidencia SENA
-==================================================
+____________________________________________________
 
 Este proyecto contiene 3 módulos principales:
 
@@ -16,7 +16,7 @@ Usuario ADMIN por defecto:
 - Documento: 999999
 - Contraseña: 999999
 
-Pasos sugeridos:
+Pasos sugeridos para el instructor:
 - Importar como "Proyecto Web existente con código fuente" en NetBeans / Eclipse.
 - Configurar un servidor (GlassFish, Payara, Tomcat) con soporte para servlets 3.x.
 - Ejecutar el proyecto y probar:
@@ -25,6 +25,3 @@ Pasos sugeridos:
   * http://localhost:8080/tu-contexto/registro     (registro)
   * Para bandeja y asignar tareas se navega desde home.jsp después del login.
 
-Recuerde:
-- Actualizar el archivo enlace_repositorio.txt con el enlace real a su repositorio Git.
-- Comprimir la carpeta con el nombre NOMBREAPELLIDO_AA2_EV02.zip para enviar al SENA.
